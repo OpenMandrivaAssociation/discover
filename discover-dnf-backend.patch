@@ -2039,7 +2039,7 @@ index 0000000..fb27ea6
 +#include <unistd.h>
 +
 +DnfTransaction::DnfTransaction(DnfResource *resource, Role role)
-+    : Transaction(resource->backend(), resource, role)
++    : Transaction(resource, role)
 +    , m_resource(resource)
 +    , m_backend(static_cast<DnfBackend *>(resource->backend()))
 +{
