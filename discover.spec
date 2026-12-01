@@ -73,6 +73,8 @@ BuildRequires:	cmake(KF6Notifications)
 BuildRequires:	cmake(KF6Package)
 BuildRequires:	cmake(KF6I18n)
 BuildRequires:	cmake(KF6KIO)
+BuildRequires:	cmake(KF6IconThemes)
+BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(Plasma) >= 5.90.0
 BuildRequires:	cmake(KF6Wallet)
 BuildRequires:	cmake(KF6Crash)
